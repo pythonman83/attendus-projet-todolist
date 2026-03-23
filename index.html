@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<!-- dir signifie direction du texte (direction).
+
+ltr signifie Left To Right → de gauche vers la droite.
+
+👉 Cela indique au navigateur que le texte de la page s’affiche dans le sens occidental classique, comme en :
+
+Français
+
+Anglais
+
+Espagnol
+
+Allemand -->
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projet de développement d'une application web de gestion de tâches professionnelles — Cahier des charges complet avec objectifs front-end et back-end.">
+    <meta name="theme-color" content="#0a0e1a">
+    <meta name="robots" content="index, follow">
+    
+    <link rel="canonical" href="https://mode83.fr/projet-gestion-taches">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- rel="shortcut icon" est obsolète (héritage Internet Explorer).
+
+    type="image/x-icon" est utilisé pour les fichiers .ico, pas pour les .png.
+
+    Les navigateurs modernes (Chrome, Edge, Firefox, Safari) utilisent simplement rel="icon". -->
+    <!-- <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon"> -->
+
+
+    <!-- Favicon standard -->
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+
+    <!-- Favicon haute résolution -->
+    <link rel="icon" type="image/png" sizes="192x192" href="favicon-192x192.png">
+
+    <!-- Apple Touch Icon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+
+    <title>Gestion de tâches professionnelles — Cahier des Charges</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        
+    </style>
+</head>
+<body>
+
+    <a class="skip-link" href="#main-content">Aller au contenu principal</a>
+    <div class="bg-pattern" aria-hidden="true"></div>
+
+    <!-- EN-TÊTE -->
+    <header class="hero" role="banner">
+        <div class="container">
+            <div class="hero-badge" aria-hidden="true">
+                <span class="dot"></span>
+                Cahier des charges
+            </div>
+            <h1>Gestion de tâches<br>professionnelles</h1>
+            <p class="hero-subtitle">Concevoir et développer une application web complète de gestion des actions à réaliser par un employé — Front-End &amp; Back-End.</p>
+            <div class="hero-divider" aria-hidden="true"></div>
+        </div>
+    </header>
+    <!-- EN-TÊTE -->
+
+    <!-- CONTENU PRINCIPAL -->
+    <main id="main-content" role="main">
+        <div class="container" style="max-width: 860px;">
+
+            <!-- OBJECTIF -->
+            <section class="section fade-in" aria-labelledby="objectif-title">
+                <div class="section-header">
+                    <div class="section-icon gold" aria-hidden="true">🎯</div>
+                    <h2 class="section-title" id="objectif-title"><span>Objectif</span> du projet</h2>
+                </div>
+                <div class="glass-card">
+                    <p style="color: var(--text-secondary); margin-bottom: 1.25rem; font-size: 1.1rem;">
+                        Concevoir et développer une application web de gestion de tâches professionnelles <br> à réaliser par un employé. <br> <br> L'application devra permettre :
+                    </p>
+                    <ul class="spec-list" role="list">
+                        <li>La création d'actions (tâches) à réaliser par un employé</li>
+                        <li>
+                            L'attribution d'un niveau de priorité pour chacune des actions :
+                            <ul class="priority-sub" role="list">
+                                <li class="p-high"><span class="badge-priority high" role="img" aria-label="Priorité haute">● Haute</span></li>
+                                <li class="p-medium"><span class="badge-priority medium" role="img" aria-label="Priorité moyenne">● Moyenne</span></li>
+                                <li class="p-low"><span class="badge-priority low" role="img" aria-label="Priorité basse">● Basse</span></li>
+                            </ul>
+                        </li>
+                        <li>La modification et la suppression des actions</li>
+                        <li>L'affichage clair et organisé des actions selon leur niveau de priorité</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- FRONT-END CCP 1 -->
+            <section class="section fade-in" aria-labelledby="frontend-title">
+                <div class="section-header">
+                    <div class="section-icon cyan" aria-hidden="true">🖥️</div>
+                    <h2 class="section-title" id="frontend-title">Partie <span>Front-End</span> — Validation CCP 1</h2>
+                </div>
+                <div class="glass-card">
+                    <p style="color: var(--text-secondary); margin-bottom: 1.25rem; font-size: 1.2rem;">Le stagiaire devra :</p>
+                    <ul class="spec-list" role="list">
+                        <li>Concevoir une interface utilisateur ergonomique et responsive</li>
+                        <li>
+                            Mettre en place un formulaire de création de tâche avec :
+                            <ul class="priority-sub" role="list">
+                                <li>Champ texte (description de l'action)</li>
+                                <li>Sélecteur de priorité (Haute / Moyenne / Basse)</li>
+                                <li>Bouton d'enregistrement</li>
+                            </ul>
+                        </li>
+                        <li>Afficher dynamiquement la liste des tâches</li>
+                        <li>Mettre en évidence visuellement les niveaux de priorité (couleurs ou badges)</li>
+                        <li>Gérer les interactions utilisateur (ajout, suppression, modification)</li>
+                        <li>Assurer la validation des champs côté client</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- BACK-END CCP 2 -->
+            <section class="section fade-in" aria-labelledby="backend-title">
+                <div class="section-header">
+                    <div class="section-icon violet" aria-hidden="true">⚙️</div>
+                    <h2 class="section-title" id="backend-title">Partie <span>Back-End</span> — Validation CCP 2</h2>
+                </div>
+                <div class="glass-card">
+                    <p style="color: var(--text-secondary); margin-bottom: 1.25rem; font-size: 1.2rem;">Le stagiaire devra :</p>
+                    <ul class="spec-list" role="list">
+                        <li>
+                            Concevoir la base de données permettant de stocker :
+                            <ul class="priority-sub" role="list">
+                                <li>Les tâches</li>
+                                <li>Leur priorité</li>
+                                <li>Leur statut éventuel :</li>
+                            </ul>
+                            <div class="status-row" role="group" aria-label="Statuts des tâches">
+                                <span class="status-pill"><span class="status-dot todo" aria-hidden="true"></span> À faire</span>
+                                <span class="status-pill"><span class="status-dot progress" aria-hidden="true"></span> En cours</span>
+                                <span class="status-pill"><span class="status-dot done" aria-hidden="true"></span> Terminé</span>
+                            </div>
+                        </li>
+                        <li>
+                            Développer les routes/API nécessaires (CRUD) :
+                            <div class="crud-grid" role="list" aria-label="Opérations CRUD" style="margin-top: 1rem;">
+                                <div class="crud-card" role="listitem">
+                                    <div class="crud-letter">C</div>
+                                    <div class="crud-label" style="font-size: 1.05rem;">Create</div>
+                                    <div class="crud-desc" style="font-size: 1rem;">Création d'une tâche</div>
+                                </div>
+                                <div class="crud-card" role="listitem">
+                                    <div class="crud-letter">R</div>
+                                    <div class="crud-label" style="font-size: 1.05rem;">Read</div>
+                                    <div class="crud-desc" style="font-size: 1rem;">Lecture des tâches</div>
+                                </div>
+                                <div class="crud-card" role="listitem">
+                                    <div class="crud-letter">U</div>
+                                    <div class="crud-label" style="font-size: 1.05rem;">Update</div>
+                                    <div class="crud-desc" style="font-size: 1rem;">Modification</div>
+                                </div>
+                                <div class="crud-card" role="listitem">
+                                    <div class="crud-letter">D</div>
+                                    <div class="crud-label" style="font-size: 1.05rem;">Delete</div>
+                                    <div class="crud-desc" style="font-size: 1rem;">Suppression</div>
+                                </div>
+                            </div>
+                        </li>
+                        <li>Mettre en place la communication entre le front-end et le back-end</li>
+                        <li>Assurer la validation des données côté serveur</li>
+                        <li>Tester le bon fonctionnement global de l'application</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- TECHNOLOGIES -->
+            <section class="section fade-in" aria-labelledby="tech-title">
+                <div class="section-header">
+                    <div class="section-icon gold" aria-hidden="true">🛠️</div>
+                    <h2 class="section-title" id="tech-title"><span>Technologies</span> requises</h2>
+                </div>
+                <div class="glass-card" style="text-align: center;">
+                    <div class="tech-badges" role="list" aria-label="Technologies utilisées">
+                        <span class="tech-badge" role="listitem">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5z" stroke="#e34c26" stroke-width="2"/><path d="M2 17l10 5 10-5" stroke="#e34c26" stroke-width="2"/><path d="M2 12l10 5 10-5" stroke="#e34c26" stroke-width="2"/></svg>
+                            HTML5
+                        </span>
+                        <span class="tech-badge" role="listitem">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="#264de4" stroke-width="2"/><path d="M8 8h8v8H8z" stroke="#264de4" stroke-width="2"/></svg>
+                            CSS3
+                        </span>
+                        <span class="tech-badge" role="listitem">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3" stroke="#7952b3" stroke-width="2"/><path d="M8 12h8" stroke="#7952b3" stroke-width="2"/></svg>
+                            Bootstrap 5.3.0
+                        </span>
+                        <span class="tech-badge" role="listitem">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2v20M2 12h20" stroke="#f7df1e" stroke-width="2"/></svg>
+                            JavaScript
+                        </span>
+                        <span class="tech-badge" role="listitem">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2v20M2 12h20" stroke="#f7df1e" stroke-width="2"/></svg>
+                            PHP PDO
+                        </span>
+                        <span class="tech-badge" role="listitem">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2v20M2 12h20" stroke="#f7df1e" stroke-width="2"/></svg>
+                            MÉTHODE MVC
+                        </span>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+    <!-- CONTENU PRINCIPAL -->
+
+    <!-- PIED DE PAGE -->
+    <footer class="site-footer" role="contentinfo">
+        <div class="container">
+            <p>Projet pédagogique — <a href="https://mode83.fr" target="_blank" rel="noopener noreferrer">MODE 83</a> · Centre de formation numérique</p>
+            <p style="margin-top: 0.3rem;">DWWM — Développeur Web et Web Mobile</p>
+        </div>
+    </footer>
+    <!-- PIED DE PAGE -->
+
+    <!-- BOUTON RETOUR HAUT DE PAGE -->
+    <button class="btn-top" id="btnTop" type="button" aria-label="Retour en haut de la page" title="Retour en haut de la page">
+        <span class="ring" aria-hidden="true"></span>
+        <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="18 15 12 9 6 15"/>
+        </svg>
+    </button>
+    <!-- BOUTON RETOUR HAUT DE PAGE -->
+
+    <!-- Charge le fichier JavaScript de Bootstrap 5.3.0 depuis le CDN jsDelivr (serveur de distribution rapide mondial) — "bundle.min.js" inclut Bootstrap JS + la librairie Popper.js (nécessaire pour les tooltips, popovers et dropdowns) dans un seul fichier minifié (compressé) pour réduire le poids — l'attribut "defer" indique au navigateur de télécharger le script en parallèle du rendu HTML sans le bloquer, puis de l'exécuter uniquement une fois que tout le DOM (la structure HTML) est entièrement chargé, ce qui améliore la performance de chargement de la page -->
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js" defer></script>
+
+   <script src="js/script.js"></script>
+
+    <script>
+    
+    </script>
+</body>
+</html>
